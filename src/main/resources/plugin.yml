@@ -1,0 +1,6 @@
+name: BouncePads
+version: '${version}'
+main: me.niilo.bouncepads.BouncePads
+api-version: '1.21'
+author: Niilo
+description: Simple configurable bounce pads.

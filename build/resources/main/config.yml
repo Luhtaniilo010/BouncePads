@@ -1,0 +1,10 @@
+vertical-power: 1.5
+forward-power: 0.4
+cooldown-milliseconds: 1000
+
+particles:
+  enabled: true
+  amount: 20
+
+sound:
+  enabled: true
